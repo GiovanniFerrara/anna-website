@@ -100,15 +100,16 @@
     >
       <img src="/instagram.svg" alt="Instagram" />
     </a>
-    <!-- LinkedIn link disabled for now (old link: https://www.linkedin.com/in/anna-hora-59a9151a3/).
-         To re-enable: turn this <span> back into <a href="NEW LINK" target="_blank" rel="noopener"> -->
-    <span
+    <a
+      href="https://www.linkedin.com/in/anna-hora-59a9151a3/"
+      target="_blank"
+      rel="noopener"
       aria-label="LinkedIn"
       class="social-icons__item"
       class:navbar--active={active}
     >
       <img src="/linkedin.svg" alt="LinkedIn" />
-    </span>
+    </a>
   </div>
 
   <!-- Page list -->
